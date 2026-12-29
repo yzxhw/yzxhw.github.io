@@ -1,0 +1,1 @@
+import{t as e}from"./page.CjziscWN.js";e(`#find-page`,()=>{document.querySelector(`#find-page`).addEventListener(`click`,()=>{document.querySelector(`#search`).click()})});

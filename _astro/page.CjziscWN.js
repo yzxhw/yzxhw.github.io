@@ -1,0 +1,1 @@
+function e(e,t){document.addEventListener(`astro:page-load`,()=>{if(!document.querySelector(e))return;let n=new AbortController;document.addEventListener(`astro:before-swap`,()=>n.abort(),{once:!0}),t(n.signal)})}export{e as t};
