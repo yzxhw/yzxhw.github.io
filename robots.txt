@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guangyufan.top/sitemap.xml
